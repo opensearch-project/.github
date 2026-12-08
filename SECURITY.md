@@ -1,3 +1,14 @@
+Table of Contents
+- [Security Issue Response Process](#security-issue-response-process)
+    - [Introduction](#introduction)
+    - [Security Response Team](#security-response-team-srt)
+    - [Current Members](#current-members)
+    - [Process](#process)
+    - [Embargo](#embargo-schedule)
+    - [Pre-disclosure List](#pre-disclosure-list)
+    - [Pre-disclosure list application process](#process)
+- [Cyber Resilience Act - CRA Stewardship](#cra-stewardship)
+
 # Security Issue Response Process
 
 ## Introduction
@@ -101,3 +112,9 @@ Organizations who meet the criteria above (i.e. significant work needed post-dis
 * The email(s) you wish added to the pre-disclosure list
 
 The OpenSearch Security Team will review your application and get back to you with their decision.
+
+# CRA Stewardship
+
+CRA stewardship: This project is supported under the Linux Foundation CRA stewardship framework, as described at https://www.linuxfoundation.org/security.
+Security vulnerabilities should be reported through the mechanisms described below, which we will coordinate with our CRA steward. For actively exploited
+vulnerabilities and severe incidents that may require CRA escalation, please use the project’s emergency security reporting mechanisms as appropriate.
